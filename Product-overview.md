@@ -26,7 +26,7 @@ A session has five moments: **set up, lift, rest, load the next set, wrap up.**
 - The right pane has a fixed top (40%, whole workout) and a live bottom (60%, the next thing you need).
 - Closed is a first-class layout, not a fallback.
 - The watch is a remote, not a second app. The phone is the source of truth.
-- One-time price, no subscription, no data collection.
+- No subscription for lifters and no data collection. Pricing is now a hypothesis: free for lifters, a paid coach tier (see below).
 - No account. Review research on Strong and Hevy found lost data and paywalls are what drive people away, so trust beats features.
 
 ## What was cut from v1, and why
@@ -37,3 +37,23 @@ A session has five moments: **set up, lift, rest, load the next set, wrap up.**
 | Cardio | Stays in Apple Health. Timed holds are now on the roadmap. |
 | Starting or editing workouts on the watch | Watch v1 only removes the need to pick up the phone mid-set. Standalone watch workouts are in Later. |
 | Automatic progression rules | Programs v1 schedules what to lift, not what weight. Last time plus RPE covers the weight call; simple next-weight hints are in Later ([#86](https://github.com/SaiNissankula/LiftLog/issues/86)). |
+
+## Lesson learned: building isn't the bottleneck, distribution is
+
+I set out to prove a better product could win. What I actually proved is that a credible multi-platform app (iPhone, Apple Watch, Mac, iCloud sync, CI, TestFlight) now takes about a weekend of directing agents. That makes building table stakes, not a moat. If I can do it in a weekend, so can anyone with a competing idea.
+
+So the real job is distribution, and the math is unforgiving. A one-time $2.99 sale nets about $2.54 under Apple's 15% small-business rate, while the median Apple Ads cost per install for US Health & Fitness apps was $3.77 in 2025 ([AppTweak](https://www.apptweak.com/aso-blog/apple-ads-benchmarks)). One paid install costs more than a sale earns, before anyone even buys. Ads can't carry this. Strong and Hevy didn't win on features. They won on years of word of mouth, reviews and social features. A better logger with no way to spread is a hobby.
+
+### Business model hypothesis (unvalidated)
+
+**The growth loop is program sharing.** Lifters already send each other programs, and coaches send them to clients. LiftLog shares a program through iMessage, so every send is a chance to reach someone new.
+
+1. **An App Clip from the shared link.** The receiver taps the link and logs that one workout with no install. The data hands off to the full app through an app group if they install. It's scoped to exactly that, because App Clips have a size cap, have their data cleared, and can't use HealthKit.
+2. **Free for lifters.** Logging, history and sync cost nothing. The review research found that paywalls are the top reason people leave Strong and Hevy, and a paywall on the receiver would break the loop.
+3. **A paid tier for senders, meaning coaches.** Client progress views, bulk sends and adherence tracking. Few buyers, but they have a real budget and a business reason to pay.
+   - *Potential idea, not a commitment:* the coach's view can work without a server. **v1 (M):** the lifter taps "Send to coach", which sends a .liftlog history file over Messages or AirDrop (program sharing in reverse), and the coach's Mac app imports it into a per-client view. It's manual, but it's private by design and enough to test whether coaches care. **v2 (L+):** live sharing with CloudKit record sharing (CKShare) from the lifter's iCloud to the coach's Mac. SwiftData's CloudKit sync doesn't support shared records, so this needs lower-level CloudKit, and it's only worth building if v1 proves demand.
+4. **How I'd validate it.** About 20 real lifters and a few coaches on TestFlight. Measure share-to-install (how many receivers log a workout, and how many install), and ask coaches to pay before building the coach tier.
+
+**Rejected: a free App Clip with a paid full app.** It looks like a neat funnel, but it puts the paywall on the person who was just sent a program, which is exactly the churn the review research measured.
+
+None of this is tested. It replaces the one-time $2.99 plan if the TestFlight numbers support it.
