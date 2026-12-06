@@ -27,6 +27,7 @@ A session has five moments: **set up, lift, rest, load the next set, wrap up.**
 - Closed is a first-class layout, not a fallback.
 - The watch is a remote, not a second app. The phone is the source of truth.
 - One-time price, no subscription, no data collection.
+- No account. Review research on Strong and Hevy found lost data and paywalls are what drive people away, so trust beats features.
 
 ## What was cut from v1, and why
 
@@ -35,4 +36,4 @@ A session has five moments: **set up, lift, rest, load the next set, wrap up.**
 | Social feed, sharing, coaching content | Not part of the journey. Every pixel goes to the workout. |
 | Cardio | Stays in Apple Health. Timed holds are now on the roadmap. |
 | Starting or editing workouts on the watch | Watch v1 only removes the need to pick up the phone mid-set. Standalone watch workouts are in Later. |
-| Programs | Routines plus "last time" covered v1. Programs are now first in Now. |
+| Automatic progression rules | Programs v1 schedules what to lift, not what weight. Last time plus RPE covers the weight call. |
