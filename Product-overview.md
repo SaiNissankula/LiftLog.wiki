@@ -38,6 +38,10 @@ A session has five moments: **set up, lift, rest, load the next set, wrap up.**
 | Starting or editing workouts on the watch | Watch v1 only removes the need to pick up the phone mid-set. Standalone watch workouts are in Later. |
 | Automatic progression rules | Programs v1 schedules what to lift, not what weight. Last time plus RPE covers the weight call; simple next-weight hints are in Later ([#86](https://github.com/SaiNissankula/LiftLog/issues/86)). |
 
+## Current plan: free launch with a kill date
+
+LiftLog 0.2.0, with the App Clip, is in App Review (submitted December 6, 2026). It launches free: no ads, no tracking, no account. After release, one month of capped Apple Ads runs as a learning exercise, not a bet that ads can carry the app. The kill review comes at release + 30 days: kill it if fewer than 20% of installs log a workout in week 2, or if there's less than 1 organic install for every 5 paid. Otherwise keep it up and look at the coach tier. The sections below are the earlier thinking that led here.
+
 ## Lesson learned: building isn't the bottleneck, distribution is
 
 I set out to prove a better product could win. What I actually proved is that a credible multi-platform app (iPhone, Apple Watch, Mac, iCloud sync, CI, TestFlight) now takes about a weekend of directing agents. That makes building table stakes, not a moat. If I can do it in a weekend, so can anyone with a competing idea.
@@ -45,6 +49,8 @@ I set out to prove a better product could win. What I actually proved is that a 
 So the real job is distribution, and the math is unforgiving. A one-time $2.99 sale nets about $2.54 under Apple's 15% small-business rate, while the median Apple Ads cost per install for US Health & Fitness apps was $3.77 in 2025 ([AppTweak](https://www.apptweak.com/aso-blog/apple-ads-benchmarks)). One paid install costs more than a sale earns, before anyone even buys. Ads can't carry this. Strong and Hevy didn't win on features. They won on years of word of mouth, reviews and social features. A better logger with no way to spread is a hobby.
 
 ### Business model hypothesis (unvalidated)
+
+*This is the earlier plan, including the $2.99 math above, kept for the record. The current plan at the top of this page replaced it.*
 
 **The growth loop is program sharing.** Lifters already send each other programs, and coaches send them to clients. LiftLog shares a program through iMessage, so every send is a chance to reach someone new.
 

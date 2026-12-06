@@ -4,6 +4,8 @@
 
 ## Recently shipped
 
+- **App Store submission:** 0.2.0, free, in App Review since December 6, 2026.
+- **App Clip for shared routines:** a friend taps a routine shared in iMessage and runs it with no install ([#97](https://github.com/SaiNissankula/LiftLog/issues/97), [#108](https://github.com/SaiNissankula/LiftLog/pull/108)).
 - **[Programs v1](https://github.com/SaiNissankula/LiftLog/issues/43):** repeating 1–14 slot cycles of routines and rest days, with Next up, volume balance and adherence. Built on the Mac or the iPhone.
 - **iCloud sync** between the iPhone, watch and Mac, with the schema deployed to Production ([#9](https://github.com/SaiNissankula/LiftLog/issues/9), [#23](https://github.com/SaiNissankula/LiftLog/issues/23)).
 - **A store that's safe to share:** unit-free weights, no duplicate library, history that doesn't change when an exercise is edited, safe watch commands, no silent save failures ([#65](https://github.com/SaiNissankula/LiftLog/issues/65)–[#68](https://github.com/SaiNissankula/LiftLog/issues/68), [#72](https://github.com/SaiNissankula/LiftLog/issues/72)).
@@ -11,9 +13,9 @@
 - **TestFlight upload** on every green build of main ([#3](https://github.com/SaiNissankula/LiftLog/issues/3)).
 - Apple Watch complications and Action button, and the Mac app in the same repo.
 
-## Now: a trustworthy TestFlight build that never loses data
+## Now: 0.2.0 in App Review
 
-Device checks on the real Duo, the watch and Mac ↔ iPhone sync, then trust fixes: the watch shows a tick as pending until the phone confirms it ([#82](https://github.com/SaiNissankula/LiftLog/issues/82)), and deletes get undo ([#84](https://github.com/SaiNissankula/LiftLog/issues/84)). The full list is in ROADMAP.md.
+0.2.0 (build 347700343387), free and with the App Clip, went to App Review on December 6, 2026. It's Waiting for Review, set to manual release. After release comes one month of capped Apple Ads as a learning exercise, then a kill review at release + 30 days: kill it if fewer than 20% of installs log a workout in week 2, or if there's less than 1 organic install for every 5 paid ([plan](https://github.com/SaiNissankula/LiftLog#launch-plan-and-kill-criteria)). The device checks and trust fixes ([#82](https://github.com/SaiNissankula/LiftLog/issues/82), [#84](https://github.com/SaiNissankula/LiftLog/issues/84)) wait on that review.
 
 ## Why trust comes first
 
