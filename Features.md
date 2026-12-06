@@ -4,7 +4,7 @@ Kano class: **Basic** (people leave without it), **Performance** (more is better
 
 | Feature | Kano | Notes |
 |---|---|---|
-| Programs | Delighter | A repeating 1–14 slot cycle of routines and rest days, with Next up, end early, adherence and a 7-day muscle balance. Built on the Mac or the iPhone ([#43](https://github.com/SaiNissankula/LiftLog/issues/43)) |
+| Programs | Delighter | A repeating 1–14 slot cycle of routines and rest days, with Next up, end early, adherence and a 7-day muscle balance. Built on the Mac or the iPhone, and shared through iMessage with a .liftlog file fallback ([#43](https://github.com/SaiNissankula/LiftLog/issues/43)) |
 | Context pane | Delighter | Switches from workout state; swipe to pin |
 | 40/60 dashboard | Delighter | Sets, time, volume, muscles against plan |
 | Unilateral sets | Performance | L and R count as one set; switch-sides timer |

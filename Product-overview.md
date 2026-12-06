@@ -36,4 +36,4 @@ A session has five moments: **set up, lift, rest, load the next set, wrap up.**
 | Social feed, sharing, coaching content | Not part of the journey. Every pixel goes to the workout. |
 | Cardio | Stays in Apple Health. Timed holds are now on the roadmap. |
 | Starting or editing workouts on the watch | Watch v1 only removes the need to pick up the phone mid-set. Standalone watch workouts are in Later. |
-| Automatic progression rules | Programs v1 schedules what to lift, not what weight. Last time plus RPE covers the weight call. |
+| Automatic progression rules | Programs v1 schedules what to lift, not what weight. Last time plus RPE covers the weight call; simple next-weight hints are in Later ([#86](https://github.com/SaiNissankula/LiftLog/issues/86)). |

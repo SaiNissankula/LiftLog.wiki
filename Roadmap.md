@@ -7,6 +7,7 @@
 - **[Programs v1](https://github.com/SaiNissankula/LiftLog/issues/43):** repeating 1–14 slot cycles of routines and rest days, with Next up, volume balance and adherence. Built on the Mac or the iPhone.
 - **iCloud sync** between the iPhone, watch and Mac, with the schema deployed to Production ([#9](https://github.com/SaiNissankula/LiftLog/issues/9), [#23](https://github.com/SaiNissankula/LiftLog/issues/23)).
 - **A store that's safe to share:** unit-free weights, no duplicate library, history that doesn't change when an exercise is edited, safe watch commands, no silent save failures ([#65](https://github.com/SaiNissankula/LiftLog/issues/65)–[#68](https://github.com/SaiNissankula/LiftLog/issues/68), [#72](https://github.com/SaiNissankula/LiftLog/issues/72)).
+- **iMessage program sharing**, with a .liftlog file fallback ([#60](https://github.com/SaiNissankula/LiftLog/issues/60)).
 - **TestFlight upload** on every green build of main ([#3](https://github.com/SaiNissankula/LiftLog/issues/3)).
 - Apple Watch complications and Action button, and the Mac app in the same repo.
 
